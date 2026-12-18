@@ -372,7 +372,7 @@
 - [oil-oil/selector](https://github.com/oil-oil/selector) - Visual element picker bookmarklet — select elements, annotate instructions, copy prompt for AI
 - [savedpixel/savedpixel-html-css-js-extractor](https://github.com/savedpixel/savedpixel-html-css-js-extractor) - Public repository for the SavedPixel HTML CSS JS Extractor Chrome extension: pick webpage elements and export clean HTML, CSS, fonts, images, optional scripts, and Markdown locally.
 - [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer) - Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, an
-- [mcpware/ui-annotator-mcp](https://github.com/mcpware/ui-annotator-mcp) - MCP server that annotates any web page with hover labels — zero extensions, works in any browser
+- [mcpware/ui-annotator-mcp](https://github.com/mcpware/ui-annotator-mcp) - Point out UI elements to Claude Code or Codex and have AI highlight them back. Free MCP server for precise frontend edits without a browser extension.
 - [antonpictures/youtube-punisher](https://github.com/antonpictures/youtube-punisher) - YouTube Ad Blocker - Chrome / Browser Extension
 - [jimineybillybob1/graveyard-keeper-2-guide](https://github.com/jimineybillybob1/graveyard-keeper-2-guide) - An iPad-friendly Graveyard Keeper II field guide with recipes, interactive map, walkthroughs and local progress tracking.
 - [naughtyduk/liquidGL](https://github.com/naughtyduk/liquidGL) - liquidGL – Liquid Glass For The Web - WebGPU/WebGL
@@ -1558,7 +1558,7 @@
 - [pstaender/csv2md](https://github.com/pstaender/csv2md) - Converts csv data to markdown tables
 - [srcery-colors/srcery-terminal](https://github.com/srcery-colors/srcery-terminal) - Srcery theme terminal configurations
 - [WuTheFWasThat/vimflowy](https://github.com/WuTheFWasThat/vimflowy) - An open source productivity tool drawing inspiration from workflowy and vim
-- [yboyer/realreleaseradar](https://github.com/yboyer/realreleaseradar) - Creates and updates a Release Radar playlist on Spotify with all your new weekly tracks.
+- [yboyer/realreleaseradar](https://github.com/yboyer/realreleaseradar) - Every Friday, get new singles and full albums from the artists you follow in one Spotify playlist
 - [misterpinedita/SpotiApp](https://github.com/misterpinedita/SpotiApp) - Angular App navigates through new releases and artist from data of spotify developer api
 - [josiahdahl/sieve](https://github.com/josiahdahl/sieve) - Discover your next favorite song or album - easily find new releases on Spotify
 - [curlconverter/curlconverter](https://github.com/curlconverter/curlconverter) - Transpile curl commands into Python, JavaScript and 27 other languages
