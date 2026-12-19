@@ -2454,6 +2454,7 @@
 
 ## others 
 
+- [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills) - Skills that guide AI coding agents to help you build product-specific AI evals.
 - [hypervideo/portless-nix](https://github.com/hypervideo/portless-nix) - Nix package for https://github.com/vercel-labs/portless
 - [nmd-113/Tray-Temps](https://github.com/nmd-113/Tray-Temps) - Monitor your PC's temps at a glance. This utility displays customizable CPU and GPU temperature icons right in your Windows system tray.
 - [jimineybillybob1/graveyard-keeper-2-guide](https://github.com/jimineybillybob1/graveyard-keeper-2-guide) - An iPad-friendly Graveyard Keeper II field guide with recipes, interactive map, walkthroughs and local progress tracking.
