@@ -368,6 +368,13 @@
 
 ## JavaScript 
 
+- [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) - 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) - An Agent Skill for making pixel art games and animations
+- [pengx17/live2d-forge](https://github.com/pengx17/live2d-forge) - Single-image to Live2D pipeline: SKILL.md + six Pion CLI commands, 7-check verifier, and a WebGPU interactive stage.
+- [SunneV/Eteru-ThreeJS-VFX](https://github.com/SunneV/Eteru-ThreeJS-VFX) - Generate 3000+ procedural effects in your browser with Three.js and WebGL 2. Explore 4,804 presets and export live 3D modules, shader atlases, images or video.
+- [Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) - Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By Moti
+- [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.
+- [cr545l/offidia](https://github.com/cr545l/offidia) - A complete note-taking app in a single HTML file. No server, no install, no account, no subscription
 - [oil-oil/selector](https://github.com/oil-oil/selector) - Visual element picker bookmarklet — select elements, annotate instructions, copy prompt for AI
 - [savedpixel/savedpixel-html-css-js-extractor](https://github.com/savedpixel/savedpixel-html-css-js-extractor) - Public repository for the SavedPixel HTML CSS JS Extractor Chrome extension: pick webpage elements and export clean HTML, CSS, fonts, images, optional scripts, and Markdown locally.
 - [mcpware/cross-code-organizer](https://github.com/mcpware/cross-code-organizer) - Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, an
@@ -801,6 +808,7 @@
 
 ## Others 
 
+- [SpotCompiled/SpotC-Plus-Plus](https://github.com/SpotCompiled/SpotC-Plus-Plus) - Compiled EeveeSpotify + QOL Enhancements IPA's, the ultimate compilement.
 - [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills) - Skills that guide AI coding agents to help you build product-specific AI evals.
 - [SpotCompiled/SpotveeC](https://github.com/SpotCompiled/SpotveeC) - Compiled EeveeSpotify IPA's.
 - [mantoufan/awesome-pastebin](https://github.com/mantoufan/awesome-pastebin) - A curated list of pastebin, code-snippet, online-clipboard, and lightweight code-sharing services. 一个 pastebin、代码片段、在线剪贴板与轻量代码分享服务的精选列表。
@@ -1133,6 +1141,7 @@
 
 ## Rust 
 
+- [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) - The headless browser for AI agents and web scraping
 - [gourlaysama/girouette](https://github.com/gourlaysama/girouette) - show the weather in the terminal, in style
 - [tuna-f1sh/cyme](https://github.com/tuna-f1sh/cyme) - List system USB buses and devices. A modern cross-platform lsusb that attempts to maintain compatibility with, but also add new features
 - [herdrdev/herdr](https://github.com/herdrdev/herdr) - the runtime your coding agents live on
