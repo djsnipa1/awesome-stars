@@ -1653,6 +1653,7 @@
 
 ## image-processing 
 
+- [off-by-some/VectorRabbit](https://github.com/off-by-some/VectorRabbit) - VectorRabbit is a browser-based image tracer and SVG editor for converting PNG, JPG and WebP images into editable vector graphics.
 - [hpjansson/chafa](https://github.com/hpjansson/chafa) - 📺🗿 Terminal graphics for the 21st century.
 - [Faster3ck/Converseen](https://github.com/Faster3ck/Converseen) - Converseen is a batch image converter and resizer
 - [ducan-ne/remove-bg](https://github.com/ducan-ne/remove-bg) - Remove background directly in your browser, powered by WebGPU
